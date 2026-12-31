@@ -115,7 +115,7 @@ Se o seu comando falhar, o código de saída dele é mantido.
 
 ## Testado com
 
-Os SDKs da OpenAI (chat e responses), da Anthropic e o Vercel AI, o axios, e o `fetch` com os formatos do Gemini e do Ollama, contra um servidor que fala como cada um. Também com Next.js 16.5 (`next dev` and `next start`) e Node.js 22.19 a 26.
+Os SDKs da OpenAI (chat e responses), da Anthropic e o Vercel AI, o axios, e o `fetch` com os formatos do Gemini e do Ollama, contra um servidor que fala como cada um. Também com Next.js 16.5 (`next dev` e `next start`) e Node.js 22.19 a 26.
 
 Serviços que copiam os endereços dessas APIs, como Azure OpenAI, OpenRouter, Groq e vLLM, são reconhecidos pelo endereço. Não testei cada um.
 
