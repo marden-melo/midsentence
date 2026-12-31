@@ -1,0 +1,27 @@
+name: Something is wrong
+description: midsentence crashed, accused an app that had noticed, missed an answer that was not complete or changed how your app behaves
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the command you ran and what it printed. Replace private names.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      description: Show how your app looks at the end of the answer
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: midsentence, Node.js, the library in the report and your system
+      placeholder: midsentence 0.1.0, Node.js 24.21.0, openai 7.82.1, macOS
+    validations:
+      required: true
